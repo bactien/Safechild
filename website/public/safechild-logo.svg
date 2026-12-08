@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="28" y1="20" x2="228" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="55%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <linearGradient id="shieldInner" x1="128" y1="36" x2="128" y2="222" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03" />
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="88" y1="128" x2="174" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Rounded Shield -->
+  <path d="M128 20 C168 35, 200 40, 218 44 C223 45, 226 50, 226 55 C226 135, 192 195, 134 232 C130 234, 126 234, 122 232 C64 195, 30 135, 30 55 C30 50, 33 45, 38 44 C56 40, 88 35, 128 20 Z" fill="url(#shieldGrad)" />
+
+  <!-- Subtle Inner Shield Bevel -->
+  <path d="M128 32 C164 46, 193 50, 210 54 C213 55, 214 57, 214 61 C214 132, 183 187, 131 220 C129 221, 127 221, 125 220 C73 187, 42 132, 42 61 C42 57, 43 55, 46 54 C63 50, 92 46, 128 32 Z" stroke="url(#shieldInner)" stroke-width="3" fill="none" />
+
+  <!-- Family / Home Roof Arch -->
+  <path d="M74 114 L128 70 L182 114" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Child Head Dot -->
+  <circle cx="128" cy="108" r="14" fill="#FFFFFF" />
+
+  <!-- Protective Emerald Check / Embrace Arc -->
+  <path d="M88 144 L116 172 L172 120" stroke="url(#emeraldGrad)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

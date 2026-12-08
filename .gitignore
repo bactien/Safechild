@@ -1,0 +1,31 @@
+# Build outputs & binaries
+bin/
+obj/
+dist/
+publish/
+out/
+node_modules/
+website/dist/
+.vercel/
+
+# IDE & user files
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+*.DotSettings.user
+
+# Logs, temp & local scratch/office docs
+*.log
+*.tmp
+*.bak
+*.docx
+~$*
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+

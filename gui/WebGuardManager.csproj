@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PlatformTarget>x64</PlatformTarget>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\assets\brand\safechild.ico</ApplicationIcon>
+    <AssemblyName>WebGuardManager</AssemblyName>
+    <RootNamespace>WebGuard.Manager</RootNamespace>
+    <Version>1.0.0</Version>
+    <Company>WebGuard Security</Company>
+    <Product>Safechild (WebGuard Manager)</Product>
+    <Description>UAC Administrator GUI for Safechild per-user website, app, schedule, and drive protection.</Description>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile Condition="'$(SelfContained)' == 'true'">true</EnableCompressionInSingleFile>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\src\Core\WebGuardPaths.cs" Link="Shared\Core\WebGuardPaths.cs" />
+    <Compile Include="..\src\Core\SecurityAcl.cs" Link="Shared\Core\SecurityAcl.cs" />
+    <Compile Include="..\src\Core\WebGuardConfig.cs" Link="Shared\Core\WebGuardConfig.cs" />
+    <Compile Include="..\src\Core\BlockLogger.cs" Link="Shared\Core\BlockLogger.cs" />
+    <Compile Include="..\src\Core\DomainMatcher.cs" Link="Shared\Core\DomainMatcher.cs" />
+    <Compile Include="..\src\Core\PasswordProtection.cs" Link="Shared\Core\PasswordProtection.cs" />
+    <Compile Include="..\src\Core\CsvReportExporter.cs" Link="Shared\Core\CsvReportExporter.cs" />
+    <Compile Include="..\src\Apps\ScheduleEvaluator.cs" Link="Shared\Apps\ScheduleEvaluator.cs" />
+    <Compile Include="..\src\Apps\UsageTracker.cs" Link="Shared\Apps\UsageTracker.cs" />
+    <Compile Include="..\src\System\UserResolver.cs" Link="Shared\System\UserResolver.cs" />
+    <Compile Include="..\src\System\TcpConnectionOwner.cs" Link="Shared\System\TcpConnectionOwner.cs" />
+    <Compile Include="..\src\System\InstallerBlocker.cs" Link="Shared\System\InstallerBlocker.cs" />
+    <Compile Include="..\src\System\DriveLocker.cs" Link="Shared\System\DriveLocker.cs" />
+    <Compile Include="..\src\Proxy\PerUserProxyManager.cs" Link="Shared\Proxy\PerUserProxyManager.cs" />
+    <Compile Include="..\src\Service\ServiceInstaller.cs" Link="Shared\Service\ServiceInstaller.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\donate_qr.jpg" LogicalName="WebGuard.Manager.Assets.donate_qr.jpg" />
+    <EmbeddedResource Include="..\assets\brand\safechild-icon.png" LogicalName="WebGuard.Manager.Assets.safechild-icon.png" />
+  </ItemGroup>
+
+</Project>
